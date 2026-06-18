@@ -1,0 +1,10 @@
+[tools]
+stylua = "latest"
+
+[tasks.fmt]
+description = "Format Lua files"
+run = "stylua metadata.lua hooks lib"
+
+[tasks.test]
+description = "Run smoke test"
+run = "bash test/smoke.sh"
